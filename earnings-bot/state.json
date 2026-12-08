@@ -301,13 +301,13 @@
   },
   "ORCL": {
     "date": "2026-12-14",
-    "hour": "",
+    "hour": "amc",
     "movedAt": "2026-11-09",
     "resultSent": "2026-09-10",
     "sent": [
       "new"
     ],
-    "status": "unofficial"
+    "status": "official"
   },
   "OUST": {
     "date": "2027-03-01",
