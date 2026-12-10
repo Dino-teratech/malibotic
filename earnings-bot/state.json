@@ -40,15 +40,20 @@
     "status": "official"
   },
   "AVGO": {
-    "date": "2026-12-09",
-    "hour": "amc",
-    "movedAt": "2026-11-11",
-    "resultSent": "2026-09-02",
+    "date": "2027-03-02",
+    "hour": "",
+    "movedAt": "2026-12-10",
+    "resultSent": "2026-12-09",
     "sent": [
-      "d0",
       "new"
     ],
-    "status": "official"
+    "status": "unofficial",
+    "track": {
+      "base": null,
+      "day": 0,
+      "from": "2026-12-09",
+      "lastDay": null
+    }
   },
   "CCJ": {
     "date": "2027-02-11",
