@@ -49,10 +49,10 @@
     ],
     "status": "unofficial",
     "track": {
-      "base": null,
-      "day": 0,
+      "base": 322.66,
+      "day": 1,
       "from": "2026-12-09",
-      "lastDay": null
+      "lastDay": "2026-12-11"
     }
   },
   "CCJ": {
@@ -85,9 +85,9 @@
     "status": "official",
     "track": {
       "base": 334.14,
-      "day": 1,
+      "day": 2,
       "from": "2026-11-24",
-      "lastDay": "2026-12-08"
+      "lastDay": "2026-12-11"
     }
   },
   "ETN": {
@@ -111,9 +111,9 @@
     "status": "unofficial",
     "track": {
       "base": 104.75,
-      "day": 3,
+      "day": 4,
       "from": "2026-11-17",
-      "lastDay": "2026-12-08"
+      "lastDay": "2026-12-11"
     }
   },
   "GOOGL": {
@@ -222,9 +222,9 @@
     "status": "official",
     "track": {
       "base": 155.46,
-      "day": 3,
+      "day": 4,
       "from": "2026-11-17",
-      "lastDay": "2026-12-08"
+      "lastDay": "2026-12-11"
     }
   },
   "ORCL": {
@@ -288,9 +288,9 @@
     "status": "unofficial",
     "track": {
       "base": 2.41,
-      "day": 3,
+      "day": 4,
       "from": "2026-11-16",
-      "lastDay": "2026-12-08"
+      "lastDay": "2026-12-11"
     }
   },
   "RGTI": {
@@ -301,13 +301,7 @@
     "sent": [
       "new"
     ],
-    "status": "official",
-    "track": {
-      "base": 11.11,
-      "day": 4,
-      "from": "2026-11-10",
-      "lastDay": "2026-12-08"
-    }
+    "status": "official"
   },
   "SNDK": {
     "date": "2027-01-27",
