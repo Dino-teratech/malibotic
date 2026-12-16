@@ -216,15 +216,20 @@
     "status": "official"
   },
   "ORCL": {
-    "date": "2026-12-14",
-    "hour": "amc",
-    "movedAt": "2026-11-09",
-    "resultSent": "2026-09-10",
+    "date": "2027-03-08",
+    "hour": "",
+    "movedAt": "2026-12-16",
+    "resultSent": "2026-12-14",
     "sent": [
-      "d0",
       "new"
     ],
-    "status": "official"
+    "status": "unofficial",
+    "track": {
+      "base": null,
+      "day": 0,
+      "from": "2026-12-14",
+      "lastDay": null
+    }
   },
   "OUST": {
     "date": "2027-03-01",
