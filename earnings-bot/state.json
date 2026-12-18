@@ -50,9 +50,9 @@
     "status": "unofficial",
     "track": {
       "base": 322.66,
-      "day": 3,
+      "day": 4,
       "from": "2026-12-09",
-      "lastDay": "2026-12-16"
+      "lastDay": "2026-12-18"
     }
   },
   "CCJ": {
@@ -82,13 +82,7 @@
     "sent": [
       "new"
     ],
-    "status": "official",
-    "track": {
-      "base": 334.14,
-      "day": 4,
-      "from": "2026-11-24",
-      "lastDay": "2026-12-16"
-    }
+    "status": "official"
   },
   "ETN": {
     "date": "2027-02-01",
@@ -190,10 +184,10 @@
     ],
     "status": "unofficial",
     "track": {
-      "base": null,
-      "day": 0,
+      "base": 859.81,
+      "day": 1,
       "from": "2026-12-17",
-      "lastDay": null
+      "lastDay": "2026-12-18"
     }
   },
   "NOK": {
@@ -232,9 +226,9 @@
     "status": "unofficial",
     "track": {
       "base": 108.32,
-      "day": 1,
+      "day": 2,
       "from": "2026-12-14",
-      "lastDay": "2026-12-16"
+      "lastDay": "2026-12-18"
     }
   },
   "OUST": {
