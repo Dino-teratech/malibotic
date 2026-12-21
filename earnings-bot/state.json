@@ -47,13 +47,7 @@
     "sent": [
       "new"
     ],
-    "status": "unofficial",
-    "track": {
-      "base": 322.66,
-      "day": 4,
-      "from": "2026-12-09",
-      "lastDay": "2026-12-18"
-    }
+    "status": "unofficial"
   },
   "CCJ": {
     "date": "2027-02-11",
@@ -185,9 +179,9 @@
     "status": "unofficial",
     "track": {
       "base": 859.81,
-      "day": 1,
+      "day": 2,
       "from": "2026-12-17",
-      "lastDay": "2026-12-18"
+      "lastDay": "2026-12-21"
     }
   },
   "NOK": {
@@ -226,9 +220,9 @@
     "status": "unofficial",
     "track": {
       "base": 108.32,
-      "day": 2,
+      "day": 3,
       "from": "2026-12-14",
-      "lastDay": "2026-12-18"
+      "lastDay": "2026-12-21"
     }
   },
   "OUST": {
