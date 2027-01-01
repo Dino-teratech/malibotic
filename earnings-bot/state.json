@@ -179,9 +179,9 @@
     "status": "unofficial",
     "track": {
       "base": 859.81,
-      "day": 3,
+      "day": 4,
       "from": "2026-12-17",
-      "lastDay": "2026-12-29"
+      "lastDay": "2027-01-01"
     }
   },
   "NOK": {
@@ -217,13 +217,7 @@
     "sent": [
       "new"
     ],
-    "status": "unofficial",
-    "track": {
-      "base": 108.32,
-      "day": 4,
-      "from": "2026-12-14",
-      "lastDay": "2026-12-29"
-    }
+    "status": "unofficial"
   },
   "OUST": {
     "date": "2027-03-01",
